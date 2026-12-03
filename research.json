@@ -1,0 +1,46 @@
+{
+  "checked": "2026-12-03",
+  "purpose": "Independent educational concept, not the official business website",
+  "business": {
+    "name": "Saugatuck Sweets Fairfield",
+    "address": "28 Reef Road, Fairfield, CT 06824",
+    "phone": "+1 203-292-8550"
+  },
+  "sources": [
+    {
+      "url": "https://www.ssfairfield.com/",
+      "used_for": "Shop offerings"
+    },
+    {
+      "url": "https://www.ssfairfield.com/treats",
+      "used_for": "Selected flavor names; availability not assumed"
+    },
+    {
+      "url": "https://www.ssfairfield.com/parties",
+      "used_for": "Upstairs party-room offering; no capacity or price claims"
+    },
+    {
+      "url": "https://www.experiencefairfieldct.org/dining-list/saugatucksweets",
+      "used_for": "Town visitor listing confirms address and telephone"
+    },
+    {
+      "url": "https://www.google.com/maps/search/?api=1&query=Saugatuck+Sweets+28+Reef+Road+Fairfield+CT",
+      "used_for": "Maps place page confirmed address and telephone in browser"
+    }
+  ],
+  "tiktok": {
+    "status": "Not verified; automated access blocked; user asked for profile link",
+    "content_used": false
+  },
+  "visuals": "Original procedural 3D and CSS/canvas art. Illustrative layout, not a measured reconstruction.",
+  "validation": [
+    "JavaScript syntax check passed",
+    "Four camera zones exercised in browser",
+    "Flavor category filter, search and selection exercised",
+    "Google Map loaded after user action in browser",
+    "Sources dialog opened and closed",
+    "390px viewport: document width equals viewport",
+    "Exact disclaimer verified as first body element",
+    "No browser console errors during checks"
+  ]
+}
